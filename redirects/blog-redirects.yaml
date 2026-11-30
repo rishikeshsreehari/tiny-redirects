@@ -259,6 +259,12 @@
 - short_url: /237333
   target_url: https://rishikeshs.com/micro/20261112-191747/
   status_code: 301
+- short_url: /44c3bf
+  target_url: https://rishikeshs.com/micro/20261130-155318/
+  status_code: 301
+- short_url: /e5b93f
+  target_url: https://rishikeshs.com/micro/20261130-171407/
+  status_code: 301
 - short_url: /cbd877
   target_url: https://rishikeshs.com/now-2024-06-09/
   status_code: 301
