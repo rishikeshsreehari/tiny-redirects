@@ -526,6 +526,9 @@
 - short_url: /376544
   target_url: https://rishikeshs.com/til/dead-key-fob-start/
   status_code: 301
+- short_url: /75128e
+  target_url: https://rishikeshs.com/til/dollar-peso-same-symbol/
+  status_code: 301
 - short_url: /3aaef8
   target_url: https://rishikeshs.com/til/esp32-in-out-solder-bridge/
   status_code: 301
@@ -540,6 +543,9 @@
   status_code: 301
 - short_url: /5b11ec
   target_url: https://rishikeshs.com/til/hugo-syntax-highlighting/
+  status_code: 301
+- short_url: /f980fc
+  target_url: https://rishikeshs.com/til/india-sim-swap-sms-block/
   status_code: 301
 - short_url: /7d4c3a
   target_url: https://rishikeshs.com/til/mac-screenshot-save-location/
