@@ -19,6 +19,9 @@
 - short_url: /9bd124
   target_url: https://rishikeshs.com/30/
   status_code: 301
+- short_url: /4cd9fa
+  target_url: https://rishikeshs.com/32/
+  status_code: 301
 - short_url: /2cafba
   target_url: https://rishikeshs.com/5-reasons-why-i-decided-to-start-a-blog/
   status_code: 301
