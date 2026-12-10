@@ -94,6 +94,9 @@
 - short_url: /e94806
   target_url: https://rishikeshs.com/nicheless/
   status_code: 301
+- short_url: /01abed
+  target_url: https://rishikeshs.com/notes-on-armenia/
+  status_code: 301
 - short_url: /a4bbca
   target_url: https://rishikeshs.com/ovarian-lottery/
   status_code: 301
